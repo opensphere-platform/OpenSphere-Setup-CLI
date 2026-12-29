@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "name": "OpenSphere Setup CLI-",
+  "version": "0.6.0-edge.63",
+  "installerChannel": "edge",
+  "sourceRepository": "opensphere-platform/OpenSphere-Backbone",
+  "sourceAuthority": "protected Gitea Backbone main",
+  "sourceRevision": "12abeb298d315348d66579e505937ebf9db9a06f",
+  "sourceProof": {
+    "pr": 595,
+    "head": "a06a6ad310cb81c7a12d82138c1ecd9729d1426b",
+    "base": "a19987ccdc75569c8fcc57173a77f240af54fef9",
+    "merge": "12abeb298d315348d66579e505937ebf9db9a06f",
+    "requiredCheck": {
+      "run": 2112,
+      "status": "success"
+    },
+    "mainCheck": 2113,
+    "storageRoleChange": {
+      "pr": 588,
+      "check": 2096
+    }
+  },
+  "distributionRepository": "opensphere-platform/OpenSphere-Setup-CLI",
+  "targetPlatform": "linux/amd64",
+  "assets": [
+    {
+      "asset": "opensphere-setup-darwin-arm64.tar.gz",
+      "sha256": "8dd0734bc962be7dc70ddc55d8059f8519fc189dcd81ce09e3c161f6f384166f",
+      "bytes": 57412311,
+      "metadata": {
+        "kind": "fresh-backbone-setup-portable",
+        "name": "OpenSphere Setup CLI-",
+        "displayName": "OpenSphere Setup CLI-0.6.0-edge.63",
+        "version": "0.6.0-edge.63",
+        "installerChannel": "edge",
+        "supportedProductChannels": [
+          "edge",
+          "candidate",
+          "stable"
+        ],
+        "catalogUrl": "https://raw.githubusercontent.com/opensphere-platform/OpenSphere-Setup-CLI/backbone-channels/channels.json",
+        "sourceRevision": "12abeb298d315348d66579e505937ebf9db9a06f",
+        "hostPlatform": "darwin-arm64",
+        "targetPlatform": "linux/amd64",
+        "setupContract": "backbone.setup/v1",
+        "installerDigest": "sha256:39dc976c983383a137d7dc3c5a7adba192bdc1a29e272a30bfc6f464267858f6",
+        "embeddedProductRelease": false,
+        "node": {
+          "version": "24.22.1",
+          "officialArchiveSha256": "89c682593d76cd44233fa53b1563264e7de9cbb189cad169135c5b4fadfbc0a7",
+          "binarySha256": "6f32069480ec14d52b6d7b1f3c7124cfbbc46203abf5ddf5c65b127435f3f329"
+        },
+        "kubectl": {
+          "version": "1.37.0",
+          "binarySha256": "583beedaebe422e71d3f1a96acef8b1fef86ea2f09a45ad01aa6c9ce287c1380"
+        },
+        "hostInstallation": false,
+        "externalStorageInInstaller": false,
+        "candidateStablePromoted": false,
+        "appleNotarization": "not_claimed",
+        "releaseScope": "CLI-distribution-not-whole-product-production-acceptance"
+      }
+    },
+    {
+      "asset": "opensphere-setup-linux-amd64.tar.gz",
+      "sha256": "3ba709f3c1520940622ecd242cbc77bb5c3f18d2da0f0f07c87b03b25a0b272c",
+      "bytes": 63865270,
+      "metadata": {
+        "kind": "fresh-backbone-setup-portable",
+        "name": "OpenSphere Setup CLI-",
+        "displayName": "OpenSphere Setup CLI-0.6.0-edge.63",
+        "version": "0.6.0-edge.63",
+        "installerChannel": "edge",
+        "supportedProductChannels": [
+          "edge",
+          "candidate",
+          "stable"
+        ],
+        "catalogUrl": "https://raw.githubusercontent.com/opensphere-platform/OpenSphere-Setup-CLI/backbone-channels/channels.json",
+        "sourceRevision": "12abeb298d315348d66579e505937ebf9db9a06f",
+        "hostPlatform": "linux-amd64",
+        "targetPlatform": "linux/amd64",
+        "setupContract": "backbone.setup/v1",
+        "installerDigest": "sha256:39dc976c983383a137d7dc3c5a7adba192bdc1a29e272a30bfc6f464267858f6",
+        "embeddedProductRelease": false,
+        "node": {
+          "version": "24.22.1",
+          "officialArchiveSha256": "eb6728e77c576a35162c122c45ccadf224d89ff00abc8dae46cc2897c6002d7c",
+          "binarySha256": "e32e2d16081cf644f88392934288086e7662529d0d43277c34f7aad2207cfafb"
+        },
+        "kubectl": {
+          "version": "1.37.0",
+          "binarySha256": "6129359f4e1f3848a5572ccb0b26cf28b8ca08cef38c95a765b2f64a2c961a2f"
+        },
+        "hostInstallation": false,
+        "externalStorageInInstaller": false,
+        "candidateStablePromoted": false,
+        "appleNotarization": "not_claimed",
+        "releaseScope": "CLI-distribution-not-whole-product-production-acceptance"
+      }
+    }
+  ],
+  "verification": [
+    {
+      "platform": "darwin-arm64",
+      "files": 225,
+      "checks": 31
+    },
+    {
+      "platform": "linux-amd64",
+      "files": 225,
+      "checks": 31
+    }
+  ],
+  "executionTestEnvironments": {
+    "darwin-arm64": "native Mac",
+    "linux-amd64": "isolated native Linux AMD64 Pod"
+  },
+  "hostDependenciesBundled": true,
+  "supportedProductChannels": [
+    "edge",
+    "candidate",
+    "stable"
+  ],
+  "embeddedProductRelease": false,
+  "productChannelUnchanged": true,
+  "wholeProductProductionAcceptance": false,
+  "downloadRequiresGitHubCredential": false,
+  "privateGHCRReadCredentialStillRequired": true
+}
